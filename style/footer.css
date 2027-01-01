@@ -50,6 +50,22 @@ footer {
   margin: 0;
 }
 
+.footer-emojis {
+  align-items: center;
+  background-color: var(--gris-fonce);
+  border-radius: 8px;
+  display: inline-flex;
+  gap: 0.45em;
+  margin-top: 0.8em;
+  padding: 0.35em 0.65em;
+}
+
+.footer-emojis .emoji {
+  display: block;
+  height: 1.35em;
+  width: 1.35em;
+}
+
 /* Liens Rapides */
 .links-col ul {
   list-style: none;
@@ -139,6 +155,7 @@ footer {
     text-align: center;
   }
 
+  .footer-emojis,
   .social-icons {
     justify-content: center;
   }
